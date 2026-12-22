@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f4c81">
+  <title>Ranjeet Electrical Services — मुंबई</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f3f6fa;
+      --card: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --brand: #0f4c81;
+      --brand-dark: #093256;
+      --accent: #f59e0b;
+      --border: #e2e8f0;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+    }
+
+    .wrap {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    header {
+      background: var(--brand);
+      color: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 2px 10px rgba(15, 23, 42, 0.12);
+    }
+
+    .nav-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+    }
+
+    .brand {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: #ffffff;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav a {
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.9rem;
+      padding: 6px 12px;
+      border-radius: 8px;
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    nav a:hover {
+      background: var(--accent);
+      color: var(--ink);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, var(--brand-dark), var(--brand));
+      color: #ffffff;
+      padding: 36px 16px;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.6rem, 4vw, 2.3rem);
+      line-height: 1.25;
+    }
+
+    .hero p {
+      margin: 0 0 18px;
+      color: #e2e8f0;
+      max-width: 680px;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 11px 18px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      background: var(--accent);
+      color: var(--ink);
+      border: 0;
+      cursor: pointer;
+    }
+
+    .btn.secondary {
+      background: rgba(255, 255, 255, 0.16);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    section {
+      padding: 28px 0;
+    }
+
+    section.alt {
+      background: #e9eff6;
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      color: var(--brand);
+      font-size: 1.4rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 14px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: 0 4px 14px rgba(15, 23, 42, 0.04);
+    }
+
+    .card h3 {
+      margin: 0 0 6px;
+      font-size: 1.05rem;
+      color: var(--brand-dark);
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .checks {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .form-box {
+      display: grid;
+      gap: 10px;
+      max-width: 540px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 8px;
+      border: 1px solid #cbd5e1;
+      font-family: inherit;
+      font-size: 0.95rem;
+      background: #ffffff;
+    }
+
+    footer {
+      background: var(--brand-dark);
+      color: #cbd5e1;
+      text-align: center;
+      padding: 18px 16px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav-wrap">
+      <a class="brand" href="#">Ranjeet Electrical</a>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#rates">Rate List</a>
+        <a href="#gallery">Our Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="wrap">
+      <p style="margin:0 0 6px;font-size:0.85rem;letter-spacing:0.06em;">PROFESSIONAL ELECTRICIAN SERVICES • MUMBAI</p>
+      <h1>आपके घर की बिजली का भरोसेमंद समाधान।</h1>
+      <p>House Wiring, Flat Wiring, Electrical Repair और Fitting के लिए संपर्क करें। साफ-सुथरा काम और सुरक्षा पर पूरा ध्यान।</p>
+      <div class="btn-row">
+        <a class="btn" href="#contact">काम बुक करें</a>
+        <a class="btn secondary" href="#gallery">हमारा काम देखें</a>
+      </div>
+      <ul class="checks">
+        <li>✓ Quality Work</li>
+        <li>✓ Safety First</li>
+        <li>✓ Direct WhatsApp Contact</li>
+      </ul>
+    </div>
+  </div>
+
+  <main>
+    <section id="services">
+      <div class="wrap">
+        <h2>हमारी इलेक्ट्रिकल सर्विस</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>House Wiring</h3>
+            <p>नए घरों के लिए सुरक्षित और साफ वायरिंग।</p>
+          </div>
+          <div class="card">
+            <h3>Flat Wiring</h3>
+            <p>फ्लैट में MCB, DB बॉक्स और पॉइंट फिटिंग।</p>
+          </div>
+          <div class="card">
+            <h3>Light &amp; Fan Fitting</h3>
+            <p>सीलिंग फैन, झूमर, LED लाइट और सॉकेट इंस्टॉलेशन।</p>
+          </div>
+          <div class="card">
+            <h3>Fault &amp; Repair</h3>
+            <p>शॉर्ट सर्किट, ट्रिपिंग और स्विचबोर्ड की मरम्मत।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="rates">
+      <div class="wrap">
+        <h2>अनुमानित रेट लिस्ट</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Basic Inspection</h3>
+            <p>जांच और छोटे फॉल्ट की पहचान — संपर्क करके पूछें।</p>
+          </div>
+          <div class="card">
+            <h3>Switch / Socket Change</h3>
+            <p>मौजूदा बोर्ड में स्विच या सॉकेट बदलना।</p>
+          </div>
+          <div class="card">
+            <h3>Fan / Light Fitting</h3>
+            <p>पॉइंट तैयार होने पर फैन या लाइट लगाना।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2>हमारा काम (Gallery)</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>DB Box Dressing</h3>
+            <p>व्यवस्थित MCB और न्यूट्रल/अर्थिंग कनेक्शन।</p>
+          </div>
+          <div class="card">
+            <h3>Modular Switchboard</h3>
+            <p>साफ कटिंग और मजबूत फिटिंग।</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="alt" id="contact">
+      <div class="wrap">
+        <h2>संपर्क करें (Mumbai)</h2>
+        <form class="form-box" onsubmit="sendEnquiry(event)">
+          <input id="name" type="text" placeholder="आपका नाम" required>
+          <input id="phone" type="tel" placeholder="मोबाइल / WhatsApp नंबर" required>
+          <textarea id="msg" rows="3" placeholder="काम का विवरण (जैसे: Flat Wiring, Fan Fitting)" required></textarea>
+          <button class="btn" type="submit">WhatsApp पर Enquiry भेजें</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Ranjeet Electrical Services • Mumbai</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function sendEnquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const phone = document.getElementById('phone').value.trim();
+      const msg = document.getElementById('msg').value.trim();
+      const text = encodeURIComponent(`नमस्ते रंजीत जी, नाम: ${name}, फ़ोन: ${phone}, काम: ${msg}`);
+      window.open(`https://wa.me/?text=${text}`, '_blank');
+    }
+  </script>
+</body>
+</html>
