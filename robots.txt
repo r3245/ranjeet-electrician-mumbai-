@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://ranjeet-electrician-mumbai.vercel.app/sitemap.xml
