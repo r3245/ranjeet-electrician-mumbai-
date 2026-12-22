@@ -216,7 +216,7 @@
 
   <div class="hero">
     <div class="wrap">
-      <p style="margin:0 0 6px;font-size:0.85rem;letter-spacing:0.06em;">PROFESSIONAL ELECTRICIAN SERVICES • MUMBAI</p>
+      <p style="margin:0 0 6px;font-size:0.85rem;letter-spacing:0.06em;">PROFESSIONAL ELECTRICIAN SERVICES • All MUMBAI</p>
       <h1>आपके घर की बिजली का भरोसेमंद समाधान।</h1>
       <p>House Wiring, Flat Wiring, Electrical Repair और Fitting के लिए संपर्क करें। साफ-सुथरा काम और सुरक्षा पर पूरा ध्यान।</p>
       <div class="btn-row">
@@ -306,20 +306,58 @@
   </main>
 
   <footer>
-    <div class="wrap">© <span id="year"></span> Ranjeet Electrical Services • Mumbai</div>
+    <div class="wrap">© <span id="year"></span> Ranjeet Electrical Services • All Mumbai</div>
   </footer>
 
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
+    <script>
+  const OWNER_WHATSAPP = "919170421386"; // अपना 10 अंकों का WhatsApp नंबर 91 के साथ डालें
 
-    function sendEnquiry(e) {
-      e.preventDefault();
-      const name = document.getElementById('name').value.trim();
-      const phone = document.getElementById('phone').value.trim();
-      const msg = document.getElementById('msg').value.trim();
-      const text = encodeURIComponent(`नमस्ते रंजीत जी, नाम: ${name}, फ़ोन: ${phone}, काम: ${msg}`);
-      window.open(`https://wa.me/?text=${text}`, '_blank');
-    }
+  const form = document.getElementById("enquiryForm");
+  const phoneInput = document.getElementById("phone");
+
+  if (phoneInput) {
+    phoneInput.addEventListener("input", () => {
+      phoneInput.value = phoneInput.value.replace(/\D/g, "").slice(0, 10);
+    });
+  }
+
+  if (form) {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const name = document.getElementById("name").value.trim();
+      const phone = phoneInput.value.trim();
+      const station = document.getElementById("station").value;
+      const work = document.getElementById("msg").value.trim();
+
+      if (!/^[6-9][0-9]{9}$/.test(phone)) {
+        alert("कृपया ग्राहक का 10 अंकों का सही WhatsApp नंबर डालें।");
+        phoneInput.focus();
+        return;
+      }
+
+      if (!station) {
+        alert("कृपया नज़दीकी मुंबई लोकल स्टेशन चुनें।");
+        document.getElementById("station").focus();
+        return;
+      }
+
+      const message =
+        `नई Booking - Ranjeet Electrical (All Mumbai)\n` +
+        `नाम: ${name}\n` +
+        `ग्राहक WhatsApp: +91 ${phone}\n` +
+        `नज़दीकी स्टेशन: ${station}\n` +
+        `काम: ${work}\n` +
+        `सीधा चैट लिंक: https://wa.me/91${phone}`;
+
+      window.open(
+        `https://wa.me/${OWNER_WHATSAPP}?text=${encodeURIComponent(message)}`,
+        "_blank",
+        "noopener,noreferrer"
+      );
+    });
+  }
   </script>
 </body>
 </html>
